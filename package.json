@@ -1,0 +1,35 @@
+{
+  "name": "stock-chef-backend",
+  "version": "1.0.0",
+  "description": "API for Stock Chef restaurant ordering and kitchen management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check db.js && node --check index.js && node --check server.js && node --check controllers/authController.js && node --check controllers/tripController.js && node --check controllers/userController.js && node --check middlewares/authMiddlewares.js && node --check models/User.js && node --check routes/authRoutes.js && node --check routes/tripRoutes.js && node --check routes/userRoutes.js && node --check utils/signToken.js && node --check utils/validators.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sameh-06/stock-chef-backend.git"
+  },
+  "keywords": [
+    "restaurant",
+    "ordering",
+    "kitchen"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.4",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.24.6"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true
+  }
+}
