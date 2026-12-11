@@ -5,7 +5,7 @@ const cors = require("cors");
 
 const userRouter = require("./routes/userRoutes");
 const authRouter = require("./routes/authRoutes");
-const tripRouter = require("./routes/tripRoutes");
+const restaurantRouter = require("./routes/restaurantRoutes");
 
 const app = express();
 
@@ -25,7 +25,7 @@ app.use(limiter);
 
 app.use("/users", userRouter);
 app.use("/auth", authRouter);
-app.use("/trips", tripRouter);
+app.use("/restaurant", restaurantRouter);
 
 module.exports = {
     app

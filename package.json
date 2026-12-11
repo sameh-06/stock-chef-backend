@@ -5,7 +5,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "node --check db.js && node --check index.js && node --check server.js && node --check controllers/authController.js && node --check controllers/tripController.js && node --check controllers/userController.js && node --check middlewares/authMiddlewares.js && node --check models/User.js && node --check routes/authRoutes.js && node --check routes/tripRoutes.js && node --check routes/userRoutes.js && node --check utils/signToken.js && node --check utils/validators.js"
+    "test": "node --check db.js && node --check index.js && node --check server.js && node --check controllers/authController.js && node --check controllers/restaurantController.js && node --check controllers/userController.js && node --check middlewares/authMiddlewares.js && node --check models/User.js && node --check routes/authRoutes.js && node --check routes/restaurantRoutes.js && node --check routes/userRoutes.js && node --check utils/signToken.js && node --check utils/validators.js"
   },
   "repository": {
     "type": "git",
